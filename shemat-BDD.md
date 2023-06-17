@@ -48,16 +48,6 @@ class Theme {
    text Theme_name
    integer ID_theme
 }
-class _prisma_migrations {
-   varchar(64) checksum
-   timestamp with time zone finished_at
-   varchar(255) migration_name
-   text logs
-   timestamp with time zone rolled_back_at
-   timestamp with time zone started_at
-   integer applied_steps_count
-   varchar(36) id
-}
 
 Compagny  -->  Sector : ID_sector
 Owner  -->  Person : ID_person
