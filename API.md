@@ -5,7 +5,20 @@
 - [How to use the API](#how-to-use-the-api)
   - [Table of Contents](#table-of-contents)
 	- [➤ How to connect user to the API](#-how-to-connect-user-to-the-api)
-	- [➤ How to use questionnaires](#-how-to-use-questionnaires)
+	
+	- [➤ How to use questions](#-how-to-use-questions)
+		- [➤ How to get question](#-how-to-get-question)
+		- [➤ How to get a questionnaire by ID (with the questions)](#-how-to-get-a-questionnaire-by-id-with-the-questions)
+		- [➤ How to create a question](#-how-to-create-a-question)
+		- [➤ How to update a question](#-how-to-update-a-question)
+		- [➤ How to delete a question](#-how-to-delete-a-question)
+	- [➤ How to use theme](#-how-to-use-theme)
+		- [➤ How to get theme](#-how-to-get-theme)
+		- [➤ How to get a theme by ID (with the questions)](#-how-to-get-a-theme-by-id-with-the-questions)
+		- [➤ How to create a theme](#-how-to-create-a-theme)
+		- [➤ How to update a theme](#-how-to-update-a-theme)
+		- [➤ How to delete a theme](#-how-to-delete-a-theme)
+	
 
 ## HTTP response status codes
 
