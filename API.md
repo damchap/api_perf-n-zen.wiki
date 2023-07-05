@@ -350,3 +350,85 @@ Response: 202
 	"message": "Le thème a été modifié"
 }
 ```
+If the theme doesn't exist the API will return a JSON with an error message like this :
+```http
+Response: 404
+{
+	"message": "Le thème n'existe pas"
+}
+```
+
+#### ➤ How to delete a theme
+
+url : https://api-perf-n-zen.vercel.app/api/V1/theme/:id
+
+For delete a theme you need to send a `DELETE` request with the access token in the header like this :
+```http
+DELETE /api/V1/theme/4 HTTP/1.1
+Password: test
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRF9wZXJzb24iOjEsIkZpcnN0X25hbWUiOiJEYW1pZW4iLCJMYXN0X25hbWUiOiJUZXN0IiwiTWFpbF9hZHJlc3MiOiJkYW1AdGVzdC5mciIsIlBhc3N3b3JkIjoidGVzdCIsIklEX2NvbXBhZ255IjoxLCJpYXQiOjE2ODg1ODgxODQsImV4cCI6MTY4ODU4OTk4NH0.tOEPL5d4PJnXXlhm6bYa1zFAgmrEIx520qCB9ArPCS4
+Host: localhost:3000
+```
+
+This request will return a JSON with the theme like this :
+```http
+Response: 202
+{
+	"message": "Le thème a été supprimé"
+}
+```
+If the theme doesn't exist the API will return a JSON with an error message like this :
+```http
+Response: 404
+{
+	"message": "Le thème n'existe pas"
+}
+```
+
+### ➤ Role
+
+#### ➤ How to get all roles
+
+url : https://api-perf-n-zen.vercel.app/api/V1/role
+
+For get all roles you need to send a `GET` request with the access token in the header like this :
+```http
+GET /api/V1/role HTTP/1.1
+Password: test
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRF9wZXJzb24iOjEsIkZpcnN0X25hbWUiOiJEYW1pZW4iLCJMYXN0X25hbWUiOiJUZXN0IiwiTWFpbF9hZHJlc3MiOiJkYW1AdGVzdC5mciIsIlBhc3N3b3JkIjoidGVzdCIsIklEX2NvbXBhZ255IjoxLCJpYXQiOjE2ODg1ODgxODQsImV4cCI6MTY4ODU4OTk4NH0.tOEPL5d4PJnXXlhm6bYa1zFAgmrEIx520qCB9ArPCS4
+Host: localhost:3000
+```
+
+This request will return a JSON with all roles like this :
+```http
+Response: 200
+[
+	{
+		"ID_role": "ADM",
+		"Role_name": "administrateur",
+		"Acces": "777"
+	},
+	{
+		"ID_role": "USR",
+		"Role_name": "User",
+		"Acces": "744"
+	}
+]
+```
+
+#### ➤ How to get a role by ID
+
+url : https://api-perf-n-zen.vercel.app/api/V1/role/:id
+
+For get a role by ID you need to send a `GET` request with the access token in the header like this :
+```http
+GET /api/V1/role/ADM HTTP/1.1
+Password: test
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRF9wZXJzb24iOjEsIkZpcnN0X25hbWUiOiJEYW1pZW4iLCJMYXN0X25hbWUiOiJUZXN0IiwiTWFpbF9hZHJlc3MiOiJkYW1AdGVzdC5mciIsIlBhc3N3b3JkIjoidGVzdCIsIklEX2NvbXBhZ255IjoxLCJpYXQiOjE2ODg1ODgxODQsImV4cCI6MTY4ODU4OTk4NH0.tOEPL5d4PJnXXlhm6bYa1zFAgmrEIx520qCB9ArPCS4
+Host: localhost:3000
+```
+
+
